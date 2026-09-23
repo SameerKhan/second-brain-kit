@@ -10,4 +10,4 @@ My vlogs are always in Urdu, even when a tool thinks it hears Hindi.
 
 **How to apply:** always set the transcription language to Urdu explicitly. If a transcript comes back in Devanagari script, treat it as a bug and re-run it, not as a fact about the video.
 
-<!-- This is a real example from Sameer's own system, kept as a sample. Delete it and write your own. -->
+<!-- A real memory from Sameer's own system, shown as an example of the shape. Your own memories go in memory/ in your brain folder. -->

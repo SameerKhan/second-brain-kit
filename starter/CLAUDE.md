@@ -1,3 +1,5 @@
+<!-- Privacy: this file stays on your computer, but your AI reads it every session and sends it to the AI company. Only write what you'd say on a stage: no secrets, no client or employer details, nothing private about other people. -->
+
 # About me
 
 <!-- Fill this in once. Your AI reads it at the start of every session. Keep it short: facts, not a biography. -->
