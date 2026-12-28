@@ -11,7 +11,7 @@
 
 # Rules
 
-<!-- One line each. Every time you correct the AI twice, the correction belongs here or in memory/. -->
+<!-- One line each, for rules that apply in every session, whatever the task. Everything else goes in memory/. -->
 
 - (e.g. Never use em dashes in anything I publish.)
 - (e.g. Never invent a detail about my life. Ask me for the real one.)
@@ -20,11 +20,14 @@
 
 You have a memory folder at `memory/` next to this file. Use it.
 
-**Before answering**, read `memory/MEMORY.md` (the index). Open any memory whose description looks relevant to the task.
+**Before answering**, read `memory/MEMORY.md` (the index). Open any memory whose description looks relevant to the task. Claude Code loads the index by itself through this line:
+
+@memory/MEMORY.md
 
 **When to save a memory:**
-- I correct you, or tell you how I want something done (type: feedback)
-- You learn a durable fact about me, my work or my projects (type: user / project)
+- I say "remember", or tell you how I want something done from now on (type: feedback)
+- I correct you: show me the one line you would save, and save it only if I say yes (type: feedback)
+- You learn a durable fact about me, my work or my projects: ask me first here too (type: user / project)
 - I point you at a tool, account, dashboard or document you'll need again (type: reference)
 
 **Don't save:** things that only matter in this conversation, anything already in this file, or secrets (passwords, API keys, bank details, other people's private information).
@@ -48,4 +51,4 @@ Then add one line to `memory/MEMORY.md`: `- [Title](file.md): one-line hook`.
 
 **Before saving**, check whether a memory already covers it. Update that file instead of creating a duplicate. If a memory turns out to be wrong, fix or delete it.
 
-**Dates:** always write absolute dates ("23 Sep 2026"), never "yesterday" or "next week".
+**Dates:** always write absolute dates ("23 Sep 2026"), never "yesterday" or "next week". If I only say "last week", write which week.
